@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ذهبك">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0d79b"/>
+      <stop offset="0.45" stop-color="#cfa356"/>
+      <stop offset="1" stop-color="#a06d1f"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7e6bf"/>
+      <stop offset="1" stop-color="#dcb877"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0f2f27"/>
+  <path d="M178 250h156l58 68H120z" fill="url(#t)"/>
+  <path d="M120 318h272l-26 62a26 26 0 0 1-24 16H170a26 26 0 0 1-24-16z" fill="url(#g)"/>
+  <path d="M150 330h212l-6 16H156z" fill="#f7e6bf" opacity=".45"/>
+</svg>
